@@ -215,17 +215,30 @@ export default function Home() {
                     <span className="animate-pulse">● LIVE</span>
                   </div>
                   <div className="space-y-2 my-4 flex-1 overflow-hidden">
-                    <p>{'>'} ОПРЕДЕЛЕНИЕ МОДЕЛИ АВТО...</p>
-                    <p className="text-white">{'>'} ОБНАРУЖЕН GEELY MONJARO</p>
-                    <p>{'>'} ПРОВЕРКА ВЕРСИИ ПРОШИВКИ...</p>
-                    <p>{'>'} ВЕР: 1.5.2 [УСТАРЕЛА]</p>
-                    <p>{'>'} ЗАГРУЗКА ЯЗЫКОВОГО ПАКЕТА [RU]...</p>
-                    <div className="w-full bg-primary/20 h-1 mt-1">
-                      <div className="bg-primary h-full w-[75%] animate-pulse"></div>
-                    </div>
-                    <p>{'>'} ПАТЧ МУЛЬТИМЕДИА...</p>
-                    <p>{'>'} ПАТЧ ПРИБОРНОЙ ПАНЕЛИ...</p>
-                    <p className="text-green-400">{'>'} УСПЕШНО. ПЕРЕЗАГРУЗКА СИСТЕМЫ.</p>
+                    <motion.div
+                      initial="hidden"
+                      animate="visible"
+                      variants={{
+                        visible: { transition: { staggerChildren: 0.8 } }
+                      }}
+                    >
+                      <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>{'>'} ОПРЕДЕЛЕНИЕ МОДЕЛИ АВТО...</motion.p>
+                      <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }} className="text-white">{'>'} ОБНАРУЖЕН GEELY MONJARO</motion.p>
+                      <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>{'>'} ПРОВЕРКА ВЕРСИИ ПРОШИВКИ...</motion.p>
+                      <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>{'>'} ВЕР: 1.5.2 [УСТАРЕЛА]</motion.p>
+                      <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>{'>'} ЗАГРУЗКА ЯЗЫКОВОГО ПАКЕТА [RU]...</motion.p>
+                      <motion.div variants={{ hidden: { opacity: 0, width: 0 }, visible: { opacity: 1, width: "100%", transition: { duration: 1.5 } } }} className="w-full bg-primary/20 h-1 mt-1">
+                        <motion.div 
+                          initial={{ width: "0%" }}
+                          animate={{ width: "75%" }}
+                          transition={{ duration: 2, delay: 4, ease: "easeInOut" }}
+                          className="bg-primary h-full animate-pulse"
+                        ></motion.div>
+                      </motion.div>
+                      <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>{'>'} ПАТЧ МУЛЬТИМЕДИА...</motion.p>
+                      <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>{'>'} ПАТЧ ПРИБОРНОЙ ПАНЕЛИ...</motion.p>
+                      <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }} className="text-green-400">{'>'} УСПЕШНО. ПЕРЕЗАГРУЗКА СИСТЕМЫ.</motion.p>
+                    </motion.div>
                   </div>
                   <div className="grid grid-cols-2 gap-2 border-t border-primary/20 pt-2">
                     <div className="bg-primary/10 p-2 text-center border border-primary/20">
