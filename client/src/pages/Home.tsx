@@ -20,7 +20,30 @@ import {
   Database,
   Lock
 } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, useInView, animate } from "framer-motion";
+import { useEffect, useRef } from "react";
+
+function Counter({ from, to }: { from: number; to: number }) {
+  const nodeRef = useRef<HTMLDivElement>(null);
+  const isInView = useInView(nodeRef, { once: true });
+
+  useEffect(() => {
+    const node = nodeRef.current;
+    if (!node || !isInView) return;
+
+    const controls = animate(from, to, {
+      duration: 4,
+      onUpdate(value) {
+        node.textContent = `${Math.round(value)}%`;
+      },
+      ease: "circOut"
+    });
+
+    return () => controls.stop();
+  }, [from, to, isInView]);
+
+  return <div ref={nodeRef} className="text-4xl font-mono font-bold text-primary" />;
+}
 
 export default function Home() {
   const fadeIn = {
@@ -331,7 +354,7 @@ export default function Home() {
                   
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 border border-primary/30 flex items-center justify-center">
                     <div className="text-center">
-                      <div className="text-4xl font-mono font-bold text-primary animate-pulse">98%</div>
+                      <Counter from={0} to={100} />
                       <div className="text-xs font-mono text-primary/70 mt-2">ОБРАБОТКА...</div>
                     </div>
                   </div>
