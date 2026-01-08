@@ -461,14 +461,22 @@ export default function Home() {
                 </p>
 
                 <div className="flex flex-col gap-4">
-                  <Button variant="outline" className="h-14 justify-start text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group">
+                  <Button 
+                    variant="outline" 
+                    className="h-14 justify-start text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group"
+                    onClick={() => window.open('https://t.me/moklaut', '_blank')}
+                  >
                     <MessageSquare className="w-5 h-5 mr-4 group-hover:text-blue-400" />
-                    TELEGRAM_КАНАЛ
+                    TELEGRAM: @MOKLAUT
                     <ArrowRight className="ml-auto w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
                   </Button>
-                  <Button variant="outline" className="h-14 justify-start text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group">
+                  <Button 
+                    variant="outline" 
+                    className="h-14 justify-start text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group"
+                    onClick={() => window.open('https://wa.me/79067487834', '_blank')}
+                  >
                     <MessageSquare className="w-5 h-5 mr-4 group-hover:text-green-400" />
-                    WHATSAPP_BUSINESS
+                    WHATSAPP: +7 906 748 7834
                     <ArrowRight className="ml-auto w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
                   </Button>
                 </div>
