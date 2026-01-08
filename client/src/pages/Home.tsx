@@ -155,7 +155,7 @@ export default function Home() {
                 <Badge variant="outline" className="font-mono text-primary border-primary/50 mb-4 px-4 py-1 rounded-none border-l-4">
                   v2.0.24 // ДОСТУПНО ОБНОВЛЕНИЕ СИСТЕМЫ
                 </Badge>
-                <h1 className="font-display text-5xl md:text-7xl font-bold leading-tight tracking-tighter">
+                <h1 className="font-display text-4xl sm:text-5xl md:text-7xl font-bold leading-tight tracking-tighter">
                   ПРОТОКОЛ <br />
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500">
                     РУСИФИКАЦИИ
@@ -163,35 +163,35 @@ export default function Home() {
                 </h1>
               </motion.div>
               
-              <motion.p variants={fadeIn} className="text-xl text-muted-foreground max-w-xl border-l border-primary/30 pl-6 font-light">
+              <motion.p variants={fadeIn} className="text-base sm:text-xl text-muted-foreground max-w-xl border-l border-primary/30 pl-4 sm:pl-6 font-light">
                 Профессиональная локализация мультимедийных систем и приборных панелей для автомобилей китайского и корейского рынка.
-                <span className="block mt-2 font-mono text-sm text-primary/80">
+                <span className="block mt-2 font-mono text-xs sm:text-sm text-primary/80">
                   {'>'} РАЗБЛОКИРОВКА ПОЛНОГО ПОТЕНЦИАЛА...
                 </span>
               </motion.p>
 
-              <motion.div variants={fadeIn} className="flex flex-wrap gap-4">
-                <Button size="lg" className="rounded-none bg-primary hover:bg-primary/90 text-primary-foreground font-mono group">
+              <motion.div variants={fadeIn} className="flex flex-col sm:flex-row gap-4">
+                <Button size="lg" className="w-full sm:w-auto rounded-none bg-primary hover:bg-primary/90 text-primary-foreground font-mono group">
                   <Zap className="w-4 h-4 mr-2 group-hover:text-yellow-300 transition-colors" />
                   ОСТАВИТЬ_ЗАЯВКУ
                 </Button>
-                <Button size="lg" variant="outline" className="rounded-none border-primary/30 hover:bg-primary/10 font-mono">
+                <Button size="lg" variant="outline" className="w-full sm:w-auto rounded-none border-primary/30 hover:bg-primary/10 font-mono">
                   СПИСОК_АВТОМОБИЛЕЙ
                 </Button>
               </motion.div>
 
-              <motion.div variants={fadeIn} className="grid grid-cols-3 gap-4 pt-8 border-t border-border/30">
+              <motion.div variants={fadeIn} className="grid grid-cols-3 gap-2 sm:gap-4 pt-8 border-t border-border/30">
                 <div className="space-y-1">
-                  <div className="text-2xl font-display font-bold text-foreground">100%</div>
-                  <div className="text-xs font-mono text-muted-foreground">БЕЗОПАСНЫЙ_ПРОТОКОЛ</div>
+                  <div className="text-xl sm:text-2xl font-display font-bold text-foreground">100%</div>
+                  <div className="text-[10px] sm:text-xs font-mono text-muted-foreground leading-tight">БЕЗОПАСНЫЙ_ПРОТОКОЛ</div>
                 </div>
                 <div className="space-y-1">
-                  <div className="text-2xl font-display font-bold text-foreground">500+</div>
-                  <div className="text-xs font-mono text-muted-foreground">ПРОШИТЫХ_СИСТЕМ</div>
+                  <div className="text-xl sm:text-2xl font-display font-bold text-foreground">500+</div>
+                  <div className="text-[10px] sm:text-xs font-mono text-muted-foreground leading-tight">ПРОШИТЫХ_СИСТЕМ</div>
                 </div>
                 <div className="space-y-1">
-                  <div className="text-2xl font-display font-bold text-foreground">24/7</div>
-                  <div className="text-xs font-mono text-muted-foreground">ТЕХ_ПОДДЕРЖКА</div>
+                  <div className="text-xl sm:text-2xl font-display font-bold text-foreground">24/7</div>
+                  <div className="text-[10px] sm:text-xs font-mono text-muted-foreground leading-tight">ТЕХ_ПОДДЕРЖКА</div>
                 </div>
               </motion.div>
             </motion.div>
@@ -255,7 +255,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4">
               {['GEELY', 'ZEEKR', 'LIXIANG', 'VOYAH', 'KIA', 'HYUNDAI', 'GENESIS', 'TANK', 'HAVAL', 'BYD', 'CHANGAN', 'OMODA'].map((brand, i) => (
                 <motion.div 
                   key={brand}
@@ -263,10 +263,10 @@ export default function Home() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ delay: i * 0.05 }}
                   viewport={{ once: true }}
-                  className="group relative h-24 bg-card border border-border hover:border-primary/50 transition-all flex items-center justify-center overflow-hidden"
+                  className="group relative h-20 sm:h-24 bg-card border border-border hover:border-primary/50 transition-all flex items-center justify-center overflow-hidden"
                 >
                   <div className="absolute inset-0 bg-primary/5 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
-                  <span className="font-display font-bold text-lg tracking-widest group-hover:text-primary transition-colors relative z-10">
+                  <span className="font-display font-bold text-base sm:text-lg tracking-widest group-hover:text-primary transition-colors relative z-10">
                     {brand}
                   </span>
                   <div className="absolute top-1 right-1 w-1 h-1 bg-primary/30 group-hover:bg-primary transition-colors"></div>
@@ -500,21 +500,21 @@ export default function Home() {
                 <div className="flex flex-col gap-4">
                   <Button 
                     variant="outline" 
-                    className="h-14 justify-start text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group"
+                    className="h-auto py-4 sm:h-14 justify-start text-base sm:text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group whitespace-normal text-left"
                     onClick={() => window.open('https://t.me/moklaut', '_blank')}
                   >
-                    <MessageSquare className="w-5 h-5 mr-4 group-hover:text-blue-400" />
-                    TELEGRAM: @MOKLAUT
-                    <ArrowRight className="ml-auto w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
+                    <MessageSquare className="w-5 h-5 mr-3 sm:mr-4 shrink-0 group-hover:text-blue-400" />
+                    <span className="truncate">TELEGRAM: @MOKLAUT</span>
+                    <ArrowRight className="ml-auto w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
                   </Button>
                   <Button 
                     variant="outline" 
-                    className="h-14 justify-start text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group"
+                    className="h-auto py-4 sm:h-14 justify-start text-base sm:text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group whitespace-normal text-left"
                     onClick={() => window.open('https://wa.me/79067487834', '_blank')}
                   >
-                    <MessageSquare className="w-5 h-5 mr-4 group-hover:text-green-400" />
-                    WHATSAPP: +7 906 748 7834
-                    <ArrowRight className="ml-auto w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
+                    <MessageSquare className="w-5 h-5 mr-3 sm:mr-4 shrink-0 group-hover:text-green-400" />
+                    <span className="truncate">WHATSAPP: +7 906 748 7834</span>
+                    <ArrowRight className="ml-auto w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
                   </Button>
                 </div>
               </div>
