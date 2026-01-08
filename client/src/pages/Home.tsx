@@ -164,16 +164,8 @@ export default function Home() {
                 </Badge>
                 <h1 className="font-display text-4xl sm:text-5xl md:text-7xl font-bold leading-tight tracking-tighter">
                   ПРОТОКОЛ <br />
-                  <span className="relative inline-block">
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500">
-                      РУСИФИКАЦИИ
-                    </span>
-                    <motion.span 
-                      className="absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent"
-                      animate={{ x: ["-100%", "100%"] }}
-                      transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
-                      style={{ mixBlendMode: "overlay" }}
-                    />
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500">
+                    РУСИФИКАЦИИ
                   </span>
                 </h1>
               </motion.div>
