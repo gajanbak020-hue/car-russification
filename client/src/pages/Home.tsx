@@ -27,18 +27,24 @@ import { useEffect, useRef, useState } from "react";
 
 function Counter({ from, to }: { from: number; to: number }) {
   const nodeRef = useRef<HTMLDivElement>(null);
-  const isInView = useInView(nodeRef, { once: true });
+  const isInView = useInView(nodeRef); // Removed { once: true } to trigger every time
 
   useEffect(() => {
     const node = nodeRef.current;
     if (!node || !isInView) return;
 
+    // Reset content immediately when coming into view
+    node.textContent = `${from}%`;
+
     const controls = animate(from, to, {
-      duration: 4,
+      duration: 3, // Synced with scanner duration (3s)
+      repeat: Infinity, // Repeat to match scanner loop
+      repeatType: "reverse", // Match scanner's back-and-forth if needed, or just loop
+      repeatDelay: 0,
       onUpdate(value) {
         node.textContent = `${Math.round(value)}%`;
       },
-      ease: "circOut"
+      ease: "linear" // Linear ease to match scanner movement
     });
 
     return () => controls.stop();
@@ -378,11 +384,6 @@ export default function Home() {
                 </p>
                 
                 <div className="space-y-8 relative overflow-hidden p-2">
-                  <motion.div 
-                    className="absolute top-0 left-0 w-full h-1 bg-primary/50 shadow-[0_0_15px_rgba(var(--primary),0.5)] z-20"
-                    animate={{ top: ["0%", "100%", "0%"] }}
-                    transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
-                  />
                   <div className="absolute left-5 top-4 bottom-4 w-px bg-border"></div>
                   
                   {[
