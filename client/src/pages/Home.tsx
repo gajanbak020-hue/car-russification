@@ -18,10 +18,12 @@ import {
   Activity,
   Code2,
   Database,
-  Lock
+  Lock,
+  Menu,
+  X
 } from "lucide-react";
-import { motion, useInView, animate } from "framer-motion";
-import { useEffect, useRef } from "react";
+import { motion, useInView, animate, AnimatePresence } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
 
 function Counter({ from, to }: { from: number; to: number }) {
   const nodeRef = useRef<HTMLDivElement>(null);
@@ -46,6 +48,8 @@ function Counter({ from, to }: { from: number; to: number }) {
 }
 
 export default function Home() {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
   const fadeIn = {
     hidden: { opacity: 0, y: 20 },
     visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
@@ -87,11 +91,44 @@ export default function Home() {
             <a href="#pricing" className="hover:text-primary transition-colors">/СТОИМОСТЬ</a>
             <a href="#contact" className="hover:text-primary transition-colors">/КОНТАКТЫ</a>
           </nav>
-          <Button variant="outline" className="font-mono text-xs border-primary/50 text-primary hover:bg-primary/10 hidden sm:flex">
-            <Activity className="w-4 h-4 mr-2" />
-            СТАТУС_СИСТЕМЫ: ОНЛАЙН
-          </Button>
+          <div className="flex items-center gap-4">
+            <Button variant="outline" className="font-mono text-xs border-primary/50 text-primary hover:bg-primary/10 hidden sm:flex">
+              <Activity className="w-4 h-4 mr-2" />
+              СТАТУС_СИСТЕМЫ: ОНЛАЙН
+            </Button>
+            <Button 
+              variant="ghost" 
+              size="icon" 
+              className="md:hidden text-primary"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            >
+              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </Button>
+          </div>
         </div>
+
+        {/* Mobile Menu Overlay */}
+        <AnimatePresence>
+          {isMobileMenuOpen && (
+            <motion.div
+              initial={{ opacity: 0, y: -20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              className="absolute top-16 left-0 right-0 bg-background/95 backdrop-blur-lg border-b border-border p-4 md:hidden flex flex-col gap-4 z-40"
+            >
+              <nav className="flex flex-col gap-4 text-sm font-mono text-muted-foreground">
+                <a href="#services" className="hover:text-primary transition-colors p-2" onClick={() => setIsMobileMenuOpen(false)}>/УСЛУГИ</a>
+                <a href="#process" className="hover:text-primary transition-colors p-2" onClick={() => setIsMobileMenuOpen(false)}>/ПРОЦЕСС</a>
+                <a href="#pricing" className="hover:text-primary transition-colors p-2" onClick={() => setIsMobileMenuOpen(false)}>/СТОИМОСТЬ</a>
+                <a href="#contact" className="hover:text-primary transition-colors p-2" onClick={() => setIsMobileMenuOpen(false)}>/КОНТАКТЫ</a>
+              </nav>
+              <Button variant="outline" className="font-mono text-xs border-primary/50 text-primary hover:bg-primary/10 w-full justify-start">
+                <Activity className="w-4 h-4 mr-2" />
+                СТАТУС_СИСТЕМЫ: ОНЛАЙН
+              </Button>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </header>
 
       <main className="relative z-10 pt-16">
