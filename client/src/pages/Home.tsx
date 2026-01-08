@@ -377,8 +377,13 @@ export default function Home() {
                   Наш процесс имитирует дилерские диагностические процедуры. Мы гарантируем целостность данных на каждом этапе с помощью резервного копирования и проверки контрольных сумм.
                 </p>
                 
-                <div className="space-y-8 relative">
-                  <div className="absolute left-3 top-4 bottom-4 w-px bg-border"></div>
+                <div className="space-y-8 relative overflow-hidden p-2">
+                  <motion.div 
+                    className="absolute top-0 left-0 w-full h-1 bg-primary/50 shadow-[0_0_15px_rgba(var(--primary),0.5)] z-20"
+                    animate={{ top: ["0%", "100%", "0%"] }}
+                    transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
+                  />
+                  <div className="absolute left-5 top-4 bottom-4 w-px bg-border"></div>
                   
                   {[
                     { title: "ДИАГНОСТИЧЕСКОЕ_СКАНИРОВАНИЕ", desc: "Проверка аппаратной совместимости и анализ версии прошивки." },
@@ -387,7 +392,7 @@ export default function Home() {
                     { title: "СИСТЕМНАЯ_ВЕРИФИКАЦИЯ", desc: "Функциональное тестирование всех модулей и сброс кодов ошибок." }
                   ].map((step, i) => (
                     <div key={i} className="relative pl-10">
-                      <div className="absolute left-0 top-1 w-6 h-6 bg-background border border-primary rounded-none flex items-center justify-center z-10">
+                      <div className="absolute left-2 top-1 w-6 h-6 bg-background border border-primary rounded-none flex items-center justify-center z-10">
                         <div className="w-2 h-2 bg-primary"></div>
                       </div>
                       <h4 className="font-display font-bold text-lg mb-1">{step.title}</h4>
@@ -398,7 +403,12 @@ export default function Home() {
               </div>
               
               <div className="w-full md:w-1/2 relative">
-                <div className="relative aspect-square border border-border bg-black/50 p-1">
+                <div className="relative aspect-square border border-border bg-black/50 p-1 overflow-hidden">
+                  <motion.div 
+                    className="absolute top-0 left-0 w-full h-2 bg-primary/80 shadow-[0_0_20px_rgba(var(--primary),0.8)] z-30"
+                    animate={{ top: ["0%", "100%", "0%"] }}
+                    transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
+                  />
                   <div className="absolute inset-0 bg-[url('/images/process-diagnostic.jpg')] bg-cover bg-center opacity-50"></div>
                   <div className="absolute inset-0 bg-[linear-gradient(0deg,transparent_24%,rgba(255,0,0,.1)_25%,rgba(255,0,0,.1)_26%,transparent_27%,transparent_74%,rgba(255,0,0,.1)_75%,rgba(255,0,0,.1)_76%,transparent_77%,transparent),linear-gradient(90deg,transparent_24%,rgba(255,0,0,.1)_25%,rgba(255,0,0,.1)_26%,transparent_27%,transparent_74%,rgba(255,0,0,.1)_75%,rgba(255,0,0,.1)_76%,transparent_77%,transparent)] bg-[length:50px_50px]"></div>
                   
