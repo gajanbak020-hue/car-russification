@@ -44,7 +44,7 @@ function Counter({ from, to }: { from: number; to: number }) {
       onUpdate(value) {
         node.textContent = `${Math.round(value)}%`;
       },
-      ease: "linear" // Linear ease to match scanner movement
+      ease: "easeInOut" // Match the scanner's easeInOut
     });
 
     return () => controls.stop();
@@ -163,7 +163,7 @@ export default function Home() {
                 </Badge>
                 <h1 className="font-display text-4xl sm:text-5xl md:text-7xl font-bold leading-tight tracking-tighter">
                   ПРОТОКОЛ <br />
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500">
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500 animate-pulse">
                     РУСИФИКАЦИИ
                   </span>
                 </h1>
