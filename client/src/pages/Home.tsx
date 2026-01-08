@@ -59,14 +59,14 @@ export default function Home() {
             <span className="font-display font-bold text-xl tracking-tighter">RUSS_AUTO<span className="text-primary">.SYS</span></span>
           </div>
           <nav className="hidden md:flex items-center gap-8 text-sm font-mono text-muted-foreground">
-            <a href="#services" className="hover:text-primary transition-colors">/SERVICES</a>
-            <a href="#process" className="hover:text-primary transition-colors">/PROCESS</a>
-            <a href="#pricing" className="hover:text-primary transition-colors">/PRICING</a>
-            <a href="#contact" className="hover:text-primary transition-colors">/CONTACT</a>
+            <a href="#services" className="hover:text-primary transition-colors">/УСЛУГИ</a>
+            <a href="#process" className="hover:text-primary transition-colors">/ПРОЦЕСС</a>
+            <a href="#pricing" className="hover:text-primary transition-colors">/СТОИМОСТЬ</a>
+            <a href="#contact" className="hover:text-primary transition-colors">/КОНТАКТЫ</a>
           </nav>
           <Button variant="outline" className="font-mono text-xs border-primary/50 text-primary hover:bg-primary/10 hidden sm:flex">
             <Activity className="w-4 h-4 mr-2" />
-            SYSTEM_STATUS: ONLINE
+            СТАТУС_СИСТЕМЫ: ОНЛАЙН
           </Button>
         </div>
       </header>
@@ -93,45 +93,45 @@ export default function Home() {
             >
               <motion.div variants={fadeIn}>
                 <Badge variant="outline" className="font-mono text-primary border-primary/50 mb-4 px-4 py-1 rounded-none border-l-4">
-                  v2.0.24 // SYSTEM UPDATE AVAILABLE
+                  v2.0.24 // ДОСТУПНО ОБНОВЛЕНИЕ СИСТЕМЫ
                 </Badge>
                 <h1 className="font-display text-5xl md:text-7xl font-bold leading-tight tracking-tighter">
-                  RUSS_IFICATION <br />
+                  ПРОТОКОЛ <br />
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500">
-                    PROTOCOL
+                    РУСИФИКАЦИИ
                   </span>
                 </h1>
               </motion.div>
               
               <motion.p variants={fadeIn} className="text-xl text-muted-foreground max-w-xl border-l border-primary/30 pl-6 font-light">
-                Professional localization of multimedia systems and instrument clusters for Chinese and Korean vehicles. 
+                Профессиональная локализация мультимедийных систем и приборных панелей для автомобилей китайского и корейского рынка.
                 <span className="block mt-2 font-mono text-sm text-primary/80">
-                  {'>'} UNLOCKING FULL POTENTIAL...
+                  {'>'} РАЗБЛОКИРОВКА ПОЛНОГО ПОТЕНЦИАЛА...
                 </span>
               </motion.p>
 
               <motion.div variants={fadeIn} className="flex flex-wrap gap-4">
                 <Button size="lg" className="rounded-none bg-primary hover:bg-primary/90 text-primary-foreground font-mono group">
                   <Zap className="w-4 h-4 mr-2 group-hover:text-yellow-300 transition-colors" />
-                  INITIATE_REQUEST
+                  ОСТАВИТЬ_ЗАЯВКУ
                 </Button>
                 <Button size="lg" variant="outline" className="rounded-none border-primary/30 hover:bg-primary/10 font-mono">
-                  VIEW_COMPATIBILITY_LIST
+                  СПИСОК_АВТОМОБИЛЕЙ
                 </Button>
               </motion.div>
 
               <motion.div variants={fadeIn} className="grid grid-cols-3 gap-4 pt-8 border-t border-border/30">
                 <div className="space-y-1">
                   <div className="text-2xl font-display font-bold text-foreground">100%</div>
-                  <div className="text-xs font-mono text-muted-foreground">SAFE_PROTOCOL</div>
+                  <div className="text-xs font-mono text-muted-foreground">БЕЗОПАСНЫЙ_ПРОТОКОЛ</div>
                 </div>
                 <div className="space-y-1">
                   <div className="text-2xl font-display font-bold text-foreground">500+</div>
-                  <div className="text-xs font-mono text-muted-foreground">SYSTEMS_PATCHED</div>
+                  <div className="text-xs font-mono text-muted-foreground">ПРОШИТЫХ_СИСТЕМ</div>
                 </div>
                 <div className="space-y-1">
                   <div className="text-2xl font-display font-bold text-foreground">24/7</div>
-                  <div className="text-xs font-mono text-muted-foreground">TECH_SUPPORT</div>
+                  <div className="text-xs font-mono text-muted-foreground">ТЕХ_ПОДДЕРЖКА</div>
                 </div>
               </motion.div>
             </motion.div>
@@ -151,21 +151,21 @@ export default function Home() {
                 
                 <div className="h-full flex flex-col justify-between font-mono text-xs text-primary/70">
                   <div className="flex justify-between border-b border-primary/20 pb-2">
-                    <span>SYS.DIAGNOSTIC</span>
+                    <span>СИС.ДИАГНОСТИКА</span>
                     <span className="animate-pulse">● LIVE</span>
                   </div>
                   <div className="space-y-2 my-4 flex-1 overflow-hidden">
-                    <p>{'>'} DETECTING VEHICLE MODEL...</p>
-                    <p className="text-white">{'>'} GEELY MONJARO DETECTED</p>
-                    <p>{'>'} CHECKING FIRMWARE VERSION...</p>
-                    <p>{'>'} VER: 1.5.2 [OUTDATED]</p>
-                    <p>{'>'} DOWNLOADING LANGUAGE PACK [RU]...</p>
+                    <p>{'>'} ОПРЕДЕЛЕНИЕ МОДЕЛИ АВТО...</p>
+                    <p className="text-white">{'>'} ОБНАРУЖЕН GEELY MONJARO</p>
+                    <p>{'>'} ПРОВЕРКА ВЕРСИИ ПРОШИВКИ...</p>
+                    <p>{'>'} ВЕР: 1.5.2 [УСТАРЕЛА]</p>
+                    <p>{'>'} ЗАГРУЗКА ЯЗЫКОВОГО ПАКЕТА [RU]...</p>
                     <div className="w-full bg-primary/20 h-1 mt-1">
                       <div className="bg-primary h-full w-[75%] animate-pulse"></div>
                     </div>
-                    <p>{'>'} PATCHING MULTIMEDIA...</p>
-                    <p>{'>'} PATCHING DASHBOARD...</p>
-                    <p className="text-green-400">{'>'} SUCCESS. REBOOTING SYSTEM.</p>
+                    <p>{'>'} ПАТЧ МУЛЬТИМЕДИА...</p>
+                    <p>{'>'} ПАТЧ ПРИБОРНОЙ ПАНЕЛИ...</p>
+                    <p className="text-green-400">{'>'} УСПЕШНО. ПЕРЕЗАГРУЗКА СИСТЕМЫ.</p>
                   </div>
                   <div className="grid grid-cols-2 gap-2 border-t border-primary/20 pt-2">
                     <div className="bg-primary/10 p-2 text-center border border-primary/20">
@@ -186,12 +186,12 @@ export default function Home() {
           <div className="container">
             <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
               <div>
-                <h2 className="font-display text-3xl font-bold mb-2">SUPPORTED_VEHICLES</h2>
-                <p className="text-muted-foreground font-mono text-sm">DATABASE_UPDATED: 2024.01.08</p>
+                <h2 className="font-display text-3xl font-bold mb-2">ПОДДЕРЖИВАЕМЫЕ_АВТО</h2>
+                <p className="text-muted-foreground font-mono text-sm">БАЗА_ОБНОВЛЕНА: 2024.01.08</p>
               </div>
               <div className="flex gap-2">
-                <Badge variant="secondary" className="rounded-none font-mono">CN_MARKET</Badge>
-                <Badge variant="secondary" className="rounded-none font-mono">KR_MARKET</Badge>
+                <Badge variant="secondary" className="rounded-none font-mono">РЫНОК_CN</Badge>
+                <Badge variant="secondary" className="rounded-none font-mono">РЫНОК_KR</Badge>
               </div>
             </div>
 
@@ -221,11 +221,11 @@ export default function Home() {
         <section id="services" className="py-24 relative">
           <div className="container">
             <div className="text-center max-w-2xl mx-auto mb-16">
-              <Badge variant="outline" className="mb-4 border-primary/30 text-primary font-mono rounded-none">SYSTEM_MODULES</Badge>
-              <h2 className="font-display text-4xl font-bold mb-4">AVAILABLE_SERVICES</h2>
+              <Badge variant="outline" className="mb-4 border-primary/30 text-primary font-mono rounded-none">МОДУЛИ_СИСТЕМЫ</Badge>
+              <h2 className="font-display text-4xl font-bold mb-4">ДОСТУПНЫЕ_УСЛУГИ</h2>
               <p className="text-muted-foreground">
-                Comprehensive software modification for all vehicle subsystems. 
-                We operate at the kernel level to ensure stability and native performance.
+                Комплексная программная модификация всех подсистем автомобиля.
+                Мы работаем на уровне ядра, чтобы гарантировать стабильность и нативную производительность.
               </p>
             </div>
 
@@ -233,26 +233,26 @@ export default function Home() {
               {[
                 {
                   icon: <Smartphone className="w-8 h-8" />,
-                  title: "MULTIMEDIA_UNIT",
-                  desc: "Full Android system localization, app installation (Yandex, YouTube), and voice assistant configuration.",
+                  title: "МУЛЬТИМЕДИА",
+                  desc: "Полная локализация Android-систем, установка приложений (Яндекс, YouTube) и настройка голосового помощника.",
                   image: "/images/service-multimedia.jpg"
                 },
                 {
                   icon: <Cpu className="w-8 h-8" />,
-                  title: "DASHBOARD_CLUSTER",
-                  desc: "Translation of all instrument panel warnings, menus, and trip computer data into correct Russian.",
+                  title: "ПРИБОРНАЯ_ПАНЕЛЬ",
+                  desc: "Перевод всех предупреждений, меню и данных бортового компьютера на корректный русский язык.",
                   image: "/images/service-dashboard.jpg"
                 },
                 {
                   icon: <Layers className="w-8 h-8" />,
-                  title: "ENGINEERING_MENU",
-                  desc: "Unlocking hidden developer settings, enabling ADB, and removing speed/video restrictions.",
+                  title: "ИНЖЕНЕРНОЕ_МЕНЮ",
+                  desc: "Разблокировка скрытых настроек разработчика, включение ADB и снятие ограничений скорости/видео.",
                   image: "/images/process-diagnostic.jpg"
                 },
                 {
                   icon: <Globe className="w-8 h-8" />,
-                  title: "NAVIGATION_MAPS",
-                  desc: "Integration of local maps and navigation services with real-time traffic updates.",
+                  title: "НАВИГАЦИЯ_И_КАРТЫ",
+                  desc: "Интеграция местных карт и навигационных сервисов с отображением пробок в реальном времени.",
                   image: "/images/hero-bg.jpg"
                 }
               ].map((service, i) => (
@@ -284,7 +284,7 @@ export default function Home() {
                       {service.desc}
                     </p>
                     <div className="flex items-center text-xs font-mono text-primary opacity-0 group-hover:opacity-100 transition-opacity">
-                      <span className="mr-2">ACCESS_MODULE</span> <ArrowRight className="w-3 h-3" />
+                      <span className="mr-2">ДОСТУП_К_МОДУЛЮ</span> <ArrowRight className="w-3 h-3" />
                     </div>
                   </div>
                 </motion.div>
@@ -299,19 +299,19 @@ export default function Home() {
             <div className="flex flex-col md:flex-row gap-12 items-center">
               <div className="w-full md:w-1/2">
                 <Badge variant="outline" className="mb-4 border-primary/30 text-primary font-mono rounded-none">WORKFLOW</Badge>
-                <h2 className="font-display text-4xl font-bold mb-6">EXECUTION_PROTOCOL</h2>
+                <h2 className="font-display text-4xl font-bold mb-6">ПРОТОКОЛ_ВЫПОЛНЕНИЯ</h2>
                 <p className="text-muted-foreground mb-8">
-                  Our process mimics OEM diagnostic procedures. We ensure data integrity at every step with redundant backups and verification checksums.
+                  Наш процесс имитирует дилерские диагностические процедуры. Мы гарантируем целостность данных на каждом этапе с помощью резервного копирования и проверки контрольных сумм.
                 </p>
                 
                 <div className="space-y-8 relative">
                   <div className="absolute left-3 top-4 bottom-4 w-px bg-border"></div>
                   
                   {[
-                    { title: "DIAGNOSTIC_SCAN", desc: "Hardware compatibility check and firmware version analysis." },
-                    { title: "DATA_BACKUP", desc: "Full system dump to secure cloud storage before modification." },
-                    { title: "FIRMWARE_INJECTION", desc: "Flashing localized packages via OBD-II or direct chip connection." },
-                    { title: "SYSTEM_VERIFICATION", desc: "Functional testing of all modules and error code clearing." }
+                    { title: "ДИАГНОСТИЧЕСКОЕ_СКАНИРОВАНИЕ", desc: "Проверка аппаратной совместимости и анализ версии прошивки." },
+                    { title: "РЕЗЕРВНОЕ_КОПИРОВАНИЕ", desc: "Полный дамп системы в защищенное облачное хранилище перед модификацией." },
+                    { title: "ИНЪЕКЦИЯ_ПРОШИВКИ", desc: "Заливка локализованных пакетов через OBD-II или прямое подключение к чипу." },
+                    { title: "СИСТЕМНАЯ_ВЕРИФИКАЦИЯ", desc: "Функциональное тестирование всех модулей и сброс кодов ошибок." }
                   ].map((step, i) => (
                     <div key={i} className="relative pl-10">
                       <div className="absolute left-0 top-1 w-6 h-6 bg-background border border-primary rounded-none flex items-center justify-center z-10">
@@ -332,7 +332,7 @@ export default function Home() {
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 border border-primary/30 flex items-center justify-center">
                     <div className="text-center">
                       <div className="text-4xl font-mono font-bold text-primary animate-pulse">98%</div>
-                      <div className="text-xs font-mono text-primary/70 mt-2">PROCESSING...</div>
+                      <div className="text-xs font-mono text-primary/70 mt-2">ОБРАБОТКА...</div>
                     </div>
                   </div>
                   
@@ -354,33 +354,33 @@ export default function Home() {
               <Card className="bg-card/50 border-border/50 backdrop-blur-sm hover:border-primary/50 transition-colors">
                 <CardHeader>
                   <ShieldCheck className="w-10 h-10 text-primary mb-2" />
-                  <CardTitle className="font-display">NO_RISK_GUARANTEE</CardTitle>
+                  <CardTitle className="font-display">ГАРАНТИЯ_БЕЗОПАСНОСТИ</CardTitle>
                 </CardHeader>
                 <CardContent className="text-muted-foreground">
-                  We use official manufacturer protocols. No risk of "bricking" the unit. 
-                  Full rollback capability to factory state is always preserved.
+                  Мы используем официальные протоколы производителей. Никакого риска "окирпичить" блок.
+                  Всегда сохраняется возможность полного отката к заводскому состоянию.
                 </CardContent>
               </Card>
               
               <Card className="bg-card/50 border-border/50 backdrop-blur-sm hover:border-primary/50 transition-colors">
                 <CardHeader>
                   <Code2 className="w-10 h-10 text-primary mb-2" />
-                  <CardTitle className="font-display">NATIVE_INTEGRATION</CardTitle>
+                  <CardTitle className="font-display">НАТИВНАЯ_ИНТЕГРАЦИЯ</CardTitle>
                 </CardHeader>
                 <CardContent className="text-muted-foreground">
-                  Translations are context-aware, not machine generated. 
-                  Fonts and UI elements are adjusted to fit perfectly within the original interface.
+                  Переводы контекстно-зависимы, а не сгенерированы машиной.
+                  Шрифты и элементы интерфейса подогнаны так, чтобы идеально вписываться в оригинальный дизайн.
                 </CardContent>
               </Card>
               
               <Card className="bg-card/50 border-border/50 backdrop-blur-sm hover:border-primary/50 transition-colors">
                 <CardHeader>
                   <Database className="w-10 h-10 text-primary mb-2" />
-                  <CardTitle className="font-display">LIFETIME_WARRANTY</CardTitle>
+                  <CardTitle className="font-display">ПОЖИЗНЕННАЯ_ГАРАНТИЯ</CardTitle>
                 </CardHeader>
                 <CardContent className="text-muted-foreground">
-                  One-time payment for the service. If the dealer resets your firmware during maintenance, 
-                  we restore our patch for free.
+                  Единоразовая оплата услуги. Если дилер сбросит вашу прошивку во время ТО,
+                  мы восстановим наш патч бесплатно.
                 </CardContent>
               </Card>
             </div>
@@ -391,8 +391,8 @@ export default function Home() {
         <section id="pricing" className="py-24 bg-secondary/5 border-y border-border/30">
           <div className="container max-w-4xl">
             <div className="text-center mb-12">
-              <h2 className="font-display text-4xl font-bold mb-4">SERVICE_COST</h2>
-              <p className="text-muted-foreground">Transparent pricing. No hidden fees. No subscriptions.</p>
+              <h2 className="font-display text-4xl font-bold mb-4">СТОИМОСТЬ_УСЛУГИ</h2>
+              <p className="text-muted-foreground">Прозрачное ценообразование. Никаких скрытых платежей. Никаких подписок.</p>
             </div>
 
             <div className="relative bg-card border border-border p-8 md:p-12">
@@ -400,9 +400,9 @@ export default function Home() {
               
               <div className="flex flex-col md:flex-row justify-between items-center gap-8">
                 <div className="space-y-4 flex-1">
-                  <h3 className="font-display text-2xl font-bold">FULL_LOCALIZATION_PACK</h3>
+                  <h3 className="font-display text-2xl font-bold">ПОЛНЫЙ_ПАКЕТ_ЛОКАЛИЗАЦИИ</h3>
                   <ul className="space-y-2">
-                    {['Multimedia System Russification', 'Dashboard Cluster Translation', 'App Store & Navigation Install', 'Voice Assistant Setup', 'Lifetime Warranty'].map((item, i) => (
+                    {['Русификация мультимедийной системы', 'Перевод приборной панели', 'Установка магазина приложений и навигации', 'Настройка голосового помощника', 'Пожизненная гарантия'].map((item, i) => (
                       <li key={i} className="flex items-center text-sm text-muted-foreground">
                         <CheckCircle2 className="w-4 h-4 text-primary mr-2" />
                         {item}
@@ -412,12 +412,12 @@ export default function Home() {
                 </div>
                 
                 <div className="text-center md:text-right">
-                  <div className="text-sm font-mono text-muted-foreground mb-1">FIXED_PRICE</div>
+                  <div className="text-sm font-mono text-muted-foreground mb-1">ФИКСИРОВАННАЯ_ЦЕНА</div>
                   <div className="text-5xl font-display font-bold text-primary mb-4">
                     ₽45,000
                   </div>
                   <Button size="lg" className="w-full md:w-auto rounded-none bg-primary hover:bg-primary/90 text-primary-foreground font-mono">
-                    BOOK_APPOINTMENT
+                    ЗАПИСАТЬСЯ
                   </Button>
                 </div>
               </div>
@@ -430,17 +430,17 @@ export default function Home() {
           <div className="container relative z-10">
             <div className="grid lg:grid-cols-2 gap-12">
               <div>
-                <Badge variant="outline" className="mb-4 border-primary/30 text-primary font-mono rounded-none">COMMUNICATION</Badge>
-                <h2 className="font-display text-4xl font-bold mb-6">ESTABLISH_CONNECTION</h2>
+                <Badge variant="outline" className="mb-4 border-primary/30 text-primary font-mono rounded-none">СВЯЗЬ</Badge>
+                <h2 className="font-display text-4xl font-bold mb-6">УСТАНОВИТЬ_СОЕДИНЕНИЕ</h2>
                 <p className="text-muted-foreground mb-8">
-                  Ready to upgrade your vehicle? Send us a message with your car model and year. 
-                  Our engineers will confirm compatibility instantly.
+                  Готовы обновить свой автомобиль? Отправьте нам сообщение с моделью и годом выпуска вашего авто.
+                  Наши инженеры мгновенно подтвердят совместимость.
                 </p>
 
                 <div className="flex flex-col gap-4">
                   <Button variant="outline" className="h-14 justify-start text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group">
                     <MessageSquare className="w-5 h-5 mr-4 group-hover:text-blue-400" />
-                    TELEGRAM_CHANNEL
+                    TELEGRAM_КАНАЛ
                     <ArrowRight className="ml-auto w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
                   </Button>
                   <Button variant="outline" className="h-14 justify-start text-lg font-mono border-primary/30 hover:bg-primary/10 hover:text-primary hover:border-primary transition-all group">
@@ -455,24 +455,24 @@ export default function Home() {
                 <div className="absolute top-4 right-4">
                   <QrCode className="w-12 h-12 text-primary opacity-50" />
                 </div>
-                <h3 className="font-display text-xl font-bold mb-6">QUICK_REQUEST_FORM</h3>
+                <h3 className="font-display text-xl font-bold mb-6">ФОРМА_БЫСТРОЙ_ЗАЯВКИ</h3>
                 <form className="space-y-4">
                   <div className="grid grid-cols-2 gap-4">
                     <div className="space-y-2">
-                      <label className="text-xs font-mono text-muted-foreground">VEHICLE_BRAND</label>
-                      <input type="text" className="w-full bg-background border border-border p-3 text-sm focus:border-primary focus:outline-none transition-colors" placeholder="e.g. ZEEKR" />
+                      <label className="text-xs font-mono text-muted-foreground">МАРКА_АВТО</label>
+                      <input type="text" className="w-full bg-background border border-border p-3 text-sm focus:border-primary focus:outline-none transition-colors" placeholder="напр. ZEEKR" />
                     </div>
                     <div className="space-y-2">
-                      <label className="text-xs font-mono text-muted-foreground">MODEL_YEAR</label>
-                      <input type="text" className="w-full bg-background border border-border p-3 text-sm focus:border-primary focus:outline-none transition-colors" placeholder="e.g. 2023" />
+                      <label className="text-xs font-mono text-muted-foreground">ГОД_ВЫПУСКА</label>
+                      <input type="text" className="w-full bg-background border border-border p-3 text-sm focus:border-primary focus:outline-none transition-colors" placeholder="напр. 2023" />
                     </div>
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-mono text-muted-foreground">CONTACT_NUMBER</label>
+                    <label className="text-xs font-mono text-muted-foreground">КОНТАКТНЫЙ_НОМЕР</label>
                     <input type="tel" className="w-full bg-background border border-border p-3 text-sm focus:border-primary focus:outline-none transition-colors" placeholder="+7 (999) 000-00-00" />
                   </div>
                   <Button className="w-full rounded-none bg-primary hover:bg-primary/90 text-primary-foreground font-mono mt-4">
-                    SEND_DATA_PACKET
+                    ОТПРАВИТЬ_ПАКЕТ_ДАННЫХ
                   </Button>
                 </form>
               </div>
@@ -488,8 +488,8 @@ export default function Home() {
               <span className="font-display font-bold tracking-tighter">RUSS_AUTO.SYS</span>
             </div>
             <p className="text-xs font-mono text-muted-foreground">
-              © 2024 SYSTEM CORE. ALL RIGHTS RESERVED. <br />
-              UNAUTHORIZED REPRODUCTION OF FIRMWARE IS PROHIBITED.
+              © 2024 SYSTEM CORE. ВСЕ ПРАВА ЗАЩИЩЕНЫ. <br />
+              НЕСАНКЦИОНИРОВАННОЕ КОПИРОВАНИЕ ПРОШИВКИ ЗАПРЕЩЕНО.
             </p>
           </div>
         </footer>
