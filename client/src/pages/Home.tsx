@@ -44,7 +44,7 @@ function Counter({ from, to }: { from: number; to: number }) {
       onUpdate(value) {
         node.textContent = `${Math.round(value)}%`;
       },
-      ease: "easeInOut" // Match the scanner's easeInOut
+      ease: "linear" // Use linear for both to ensure perfect sync
     });
 
     return () => controls.stop();
@@ -98,9 +98,10 @@ export default function Home() {
             <a href="#contact" className="hover:text-primary transition-colors">/КОНТАКТЫ</a>
           </nav>
           <div className="flex items-center gap-4">
-            <Button variant="outline" className="font-mono text-xs border-primary/50 text-primary hover:bg-primary/10 hidden sm:flex">
-              <Activity className="w-4 h-4 mr-2" />
-              СТАТУС_СИСТЕМЫ: ОНЛАЙН
+            <Button variant="outline" className="font-mono text-xs border-primary/50 text-primary hover:bg-primary/10 hidden sm:flex relative overflow-hidden group">
+              <div className="absolute inset-0 bg-primary/20 animate-pulse"></div>
+              <Activity className="w-4 h-4 mr-2 relative z-10" />
+              <span className="relative z-10">СТАТУС_СИСТЕМЫ: ОНЛАЙН</span>
             </Button>
             <Button 
               variant="ghost" 
@@ -163,8 +164,16 @@ export default function Home() {
                 </Badge>
                 <h1 className="font-display text-4xl sm:text-5xl md:text-7xl font-bold leading-tight tracking-tighter">
                   ПРОТОКОЛ <br />
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500 animate-pulse">
-                    РУСИФИКАЦИИ
+                  <span className="relative inline-block">
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500">
+                      РУСИФИКАЦИИ
+                    </span>
+                    <motion.span 
+                      className="absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent"
+                      animate={{ x: ["-100%", "100%"] }}
+                      transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
+                      style={{ mixBlendMode: "overlay" }}
+                    />
                   </span>
                 </h1>
               </motion.div>
@@ -406,7 +415,7 @@ export default function Home() {
               <div className="w-full md:w-1/2 relative">
                 <div className="relative aspect-square border border-border bg-black/50 p-1 overflow-hidden">
                   <motion.div 
-                    className="absolute top-0 left-0 w-full h-2 bg-primary/80 shadow-[0_0_20px_rgba(var(--primary),0.8)] z-30"
+                    className="absolute top-0 left-0 w-full h-1 bg-primary/50 shadow-[0_0_15px_rgba(var(--primary),0.5)] z-20"
                     animate={{ top: ["0%", "100%", "0%"] }}
                     transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
                   />
